@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>随身游廊 · 镇妖行与蚀日行动</title>
+<meta name="description" content="三将守经，或突围海上研究站。两款 3D 游戏，手机体验触控，电脑使用键鼠。">
+<meta name="theme-color" content="#0a1118"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta property="og:title" content="随身游廊 · 双游戏大厅">
+<meta property="og:description" content="来一局《镇妖行》或《蚀日行动》。"><meta property="og:image" content="mountain-1f4020020c86.webp">
+<link rel="icon" href="mark.svg"><link rel="preload" href="mountain-1f4020020c86.webp" as="image">
+<style>
+*{box-sizing:border-box}html{background:#090f15;color-scheme:dark}body{margin:0;background:radial-gradient(ellipse at 24% 0,#182830,transparent 60%),#090f15;color:#f2efe8;font:16px/1.5 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;color:inherit;font:inherit}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:3px solid #b3f6e2;outline-offset:3px}
+main{width:min(1280px,100%);margin:auto;padding:max(4vh,env(safe-area-inset-top)) max(4vw,env(safe-area-inset-right)) max(4vh,env(safe-area-inset-bottom)) max(4vw,env(safe-area-inset-left));min-height:100vh;min-height:100svh;display:flex;flex-flow:column;justify-content:center;gap:min(4vh,35px)}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,p{margin:0}h1{display:flex;align-items:center;gap:.54em;font-weight:700;letter-spacing:.12em;font-size:clamp(21px,2.1vw,30px)}
+h1 img{width:1.5em;height:1.5em}
+#link{background:#e6f9fd0c;border:1px solid #a9c6d641;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;padding:10px 17px;min-height:42px}#link svg{width:17px;height:17px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:min(2vw,24px);height:clamp(420px,70svh,707px)}
+a{min-height:0;position:relative;isolation:isolate;border-radius:22px;box-shadow:inset 0 0 0 1px #fff2;background:#1f2d38;overflow:hidden;color:white;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,3.2vw,48px)}
+a:before,a:after{position:absolute;inset:0;content:'';pointer-events:none}
+a:before{background-size:cover;background-position:71% 40%;background-image:url(mountain-1f4020020c86.webp);z-index:-2;transition:transform .5s}
+a:after{background:linear-gradient(180deg,#04121712 25%,#06121780 55%,#081319f9 100%),linear-gradient(45deg,#09121a85,transparent 61%);z-index:-1;border:1px solid #ffffff2b;border-radius:inherit}
+.fps:before{background-image:url(station-5c3f03b63639.webp);background-position:87% 40%}
+h2{font-size:clamp(36px,4.1vw,63px);letter-spacing:.06em;line-height:1.16;text-shadow:0 2px 18px #0a111b96}
+.td h2{font-family:"Kaiti SC",KaiTi,STKaiti,serif;font-size:clamp(42px,4.9vw,78px);color:#ffe7b8}
+em{font-style:normal;color:#ffdea8;letter-spacing:.24em;font-size:14px;font-weight:600;margin-bottom:10px}
+.fps em{color:#ffab84}a p{color:#efece3;margin-top:12px;font-size:1rem}
+.play{margin-top:28px;font-size:16px;font-weight:bold;display:flex;align-items:center;justify-content:center;align-self:flex-start;gap:10px;color:#271806;background:#ffdb98;border-radius:10px;min-height:46px;padding:10px 23px;letter-spacing:.08em}
+.fps .play{background:#ff8053;color:#280f08}
+@media(hover:hover){a:hover:before{transform:scale(1.035)}#link:hover{border-color:#f8cf8b}a:hover .play{filter:brightness(1.08)}}
+footer{color:#b1bfc9;font-size:14px}footer span{display:flex;align-items:center;gap:7px}footer svg{width:18px;height:18px;flex:none}
+#msg{position:fixed;inset:auto 0 max(20px,env(safe-area-inset-bottom));width:fit-content;max-width:88vw;box-shadow:0 2px 23px #0006;border:1px solid #fff2;border-radius:11px;text-align:center;background:#121f29f5;color:#fff1c7;font-size:16px;padding:12px 24px;margin:auto;overflow-wrap:anywhere}
+#msg input{font-size:16px;display:block;width:100%;margin-top:7px}
+@media(orientation:portrait){main{padding: max(env(safe-area-inset-top),18px) 4.5vw max(env(safe-area-inset-bottom),16px);gap:17px}
+nav{flex:1;height:auto;grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(225px,1fr));gap:14px}
+a{padding:23px;border-radius:17px}.play{min-height:42px;position:absolute;right:20px;bottom:22px;font-size:14px;padding:9px 16px}.fps:before{background-position:73% 43%}
+a p{font-size:14px;margin-top:9px}h2{font-size:34px}.td h2{font-size:40px}em{margin-bottom:6px;letter-spacing:.15em}
+footer{flex-direction:column;gap:5px;text-align:center}footer span:last-child{font-size:13px}}
+@media(orientation:landscape) and (max-height:600px){main{gap:10px;padding: max(8px,env(safe-area-inset-top)) max(3vw,env(safe-area-inset-right)) max(9px,env(safe-area-inset-bottom)) max(3vw,env(safe-area-inset-left))}
+nav{flex:1;height:auto;grid-template-rows:minmax(162px,1fr)}h1{font-size:20px}
+a{padding:17px;border-radius:15px}.play{font-size:14px;position:absolute;right:15px;bottom:17px;padding:8px 14px;min-height:38px}
+a p{font-size:14px;margin-top:5px}h2{font-size:30px}.td h2{font-size:36px}em{margin-bottom:6px;letter-spacing:.15em}
+#link{font-size:14px;min-height:34px;padding:5px 14px}footer span:last-child{font-size:13px}}
+@media(max-width:354px),(orientation:landscape) and (max-width:660px) and (max-height:600px){a{padding:14px}.play{padding:8px 11px;right:14px;bottom:14px}footer span:last-child{display:none}a p{font-size:13px}#link{padding:7px 10px}}
+@media(orientation:portrait) and (max-height:615px){main{gap:10px;padding-top:max(10px,env(safe-area-inset-top));padding-bottom:max(10px,env(safe-area-inset-bottom))}nav{grid-template-rows:repeat(2,minmax(150px,1fr));gap:10px}footer span:last-child{display:none}.td h2{font-size:34px}.fps h2{font-size:31px}a p{margin-top:5px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><main>
+<header><h1><img src="mark.svg" width="40" height="40" alt="">随身游廊</h1>
+<button id="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></svg>复制大厅链接</button></header>
+<nav aria-label="游戏">
+<a href="mandate.html" class="td"><em>英雄塔防</em><h2>镇妖行</h2><p>西游二十劫 · 三将守经</p><span class="play">开始游戏</span></a>
+<a href="eclipse.html" class="fps"><em>第一人称射击</em><h2>蚀日行动</h2><p>单人战役 · 无尽围攻</p><span class="play">开始游戏</span></a>
+</nav>
+<footer><span id="note"></span><span>进度保存在当前浏览器</span></footer>
+</main>
+<div id="msg" hidden role="status"></div>
+<script>
+const mobile=matchMedia('(pointer:coarse)').matches||/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)
+const note=document.querySelector('#note'),msg=document.querySelector('#msg')
+note.textContent=mobile?'建议横屏游玩，点游戏菜单里的「大厅」可切换游戏。':'键鼠操作，按 Esc 暂停。'
+let timer
+function toast(message,delay=3000){clearTimeout(timer);msg.textContent=message;msg.hidden=false;timer=setTimeout(()=>msg.hidden=true,delay)}
+addEventListener('pageshow',()=>msg.hidden=true)
+for(const a of document.querySelectorAll('nav a')){
+ if(!mobile)a.href=a.getAttribute('href').replace('.html','-desktop.html')
+ a.onclick=()=>toast('正在打开《'+a.querySelector('h2').textContent+'》…',9000)
+}
+if(!window.WebGL2RenderingContext)note.textContent='当前浏览器缺少 3D 支持，请复制链接到 Safari 或其他支持 WebGL 2 的浏览器。'
+document.querySelector('#link').onclick=async()=>{
+ const url=new URL('./',location.href).href
+ try{await navigator.clipboard.writeText(url);toast('已复制大厅链接，可粘贴到微信。')}
+ catch{toast('长按下方网址复制',12000);let el=document.createElement('input');el.readOnly=true;el.value=url;msg.append(el);el.focus();el.select();el.setSelectionRange(0,url.length)}
+}
+</script></body></html>
